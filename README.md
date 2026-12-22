@@ -113,7 +113,7 @@ uv run pytest
 |---|---|
 | `docs/modele-evenement-masque-factoide.md` | Document de référence v0.13 : corpus, travail du chercheur, modèle Événement–Masque–Factoïde, lieux historiques et sites, import GeneWeb, interface, saisie assistée, implémentation. |
 | `docs/etude-page-claude.html` | Version page du document, générée par `tools/build_page.py`. |
-| `docs/etude-*.md` | Études d'autres logiciels (Heurist ; nodegoat, Arches, ResearchSpace ; cinq autres) et ce que le modèle leur emprunte. |
+| `docs/etude-*.md` | Études d'autres logiciels (Heurist ; nodegoat, Arches, ResearchSpace ; cinq autres) et d'un blog d'histoire numérique (*Autonomous History Hacks*), et ce que le modèle leur emprunte. |
 | `docs/relecture-oncle-neveu.md`, `docs/travail-du-chercheur.md` | Relecture critique du modèle et vision du travail du chercheur, d'où viennent les décisions 39 à 56. |
 | `docs/geneweb/` | Références du format GeneWeb (`gwFormat.md`, `genewWikitext.md`). |
 | `ressources/inventaires-archives/` | Listes d'inventaires d'archives (data.gouv.fr, Licence Ouverte 2.0), copiées et mises à jour automatiquement (`tools/maj_inventaires.py`, workflow mensuel). |
